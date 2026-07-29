@@ -1,0 +1,59 @@
+rowType,id,name,description,category,unlockedAtStart,conceptA,conceptB,result,explanation
+concept,escucha_activa,Escucha activa,"Prestar atención al mensaje, comprobar lo entendido y evitar interrupciones.",Habilidad,true,,,,
+concept,empatia,Empatía,"Reconocer y comprender la perspectiva y las emociones de otra persona.",Habilidad,true,,,,
+concept,comunicacion_clara,Comunicación clara,"Expresar información de manera directa, ordenada y comprensible.",Habilidad,true,,,,
+concept,pregunta_abierta,Pregunta abierta,"Pregunta que invita a desarrollar una respuesta y aportar contexto.",Técnica,true,,,,
+concept,validacion_emocional,Validación emocional,"Reconocer la emoción de otra persona sin minimizarla ni discutirla.",Técnica,true,,,,
+concept,cliente_enojado,Cliente enojado,"Persona que manifiesta frustración, tensión o disconformidad.",Situación,true,,,,
+concept,informacion_precisa,Información precisa,"Datos correctos, relevantes y aplicables a la situación.",Recurso,true,,,,
+concept,solucion_efectiva,Solución efectiva,"Respuesta que resuelve la necesidad concreta del cliente.",Acción,true,,,,
+concept,cliente_comprendido,Cliente comprendido,"Cliente que percibe que su problema y su perspectiva fueron entendidos.",Resultado,false,,,,
+concept,necesidades_detectadas,Necesidades detectadas,"Comprensión clara de lo que la persona necesita resolver.",Resultado,false,,,,
+concept,calma,Calma,"Disminución de la intensidad emocional que permite continuar el diálogo.",Estado,false,,,,
+concept,conflicto_encauzado,Conflicto encauzado,"Situación tensa que vuelve a un intercambio manejable y orientado a soluciones.",Resultado,false,,,,
+concept,claridad,Claridad,"Comprensión compartida de la información y de los próximos pasos.",Resultado,false,,,,
+concept,confianza,Confianza,"Seguridad de que la otra parte comprende la situación y actuará de forma coherente.",Resultado,false,,,,
+concept,contencion_emocional,Contención emocional,"Acompañamiento que ayuda a una persona a sentirse reconocida y sostenida.",Resultado,false,,,,
+concept,orientacion,Orientación,"Guía concreta para comprender qué hacer y cómo avanzar.",Resultado,false,,,,
+concept,respuesta_util,Respuesta útil,"Información o acción que ayuda de forma directa a resolver la necesidad.",Resultado,false,,,,
+concept,tension_reducida,Tensión reducida,"Descenso inicial de la hostilidad o la frustración durante la interacción.",Estado,false,,,,
+concept,resolucion,Resolución,"Cierre satisfactorio del problema planteado.",Resultado,false,,,,
+concept,cliente_satisfecho,Cliente satisfecho,"Cliente que considera que recibió una atención adecuada y una respuesta valiosa.",Resultado,false,,,,
+concept,acuerdo,Acuerdo,"Comprensión y aceptación compartida sobre una decisión o un próximo paso.",Resultado,false,,,,
+concept,experiencia_positiva,Experiencia positiva,"Interacción percibida como clara, respetuosa y resolutiva.",Resultado,false,,,,
+concept,fidelizacion,Fidelización,"Mayor predisposición del cliente a mantener el vínculo con la organización.",Impacto,false,,,,
+concept,atencion_personalizada,Atención personalizada,"Respuesta adaptada a las necesidades y al contexto particular del cliente.",Resultado,false,,,,
+concept,relacion_fortalecida,Relación fortalecida,"Vínculo que gana estabilidad gracias a interacciones consistentes y satisfactorias.",Impacto,false,,,,
+concept,prevencion_reclamos,Prevención de reclamos,"Reducción de futuros problemas mediante información clara y soluciones adecuadas.",Impacto,false,,,,
+combination,,,,,,escucha_activa,empatia,cliente_comprendido,"La escucha permite comprender el mensaje y la empatía permite reconocer la perspectiva emocional del cliente."
+combination,,,,,,pregunta_abierta,escucha_activa,necesidades_detectadas,"Preguntar de forma abierta y escuchar la respuesta permite identificar la necesidad real, no solo el primer pedido."
+combination,,,,,,validacion_emocional,cliente_enojado,calma,"Reconocer la emoción sin confrontarla reduce la necesidad del cliente de intensificar su reclamo."
+combination,,,,,,calma,comunicacion_clara,conflicto_encauzado,"Con menor intensidad emocional, una comunicación clara ayuda a orientar la conversación hacia el problema y su solución."
+combination,,,,,,informacion_precisa,comunicacion_clara,claridad,"La información correcta resulta más comprensible cuando se presenta de forma ordenada y directa."
+combination,,,,,,empatia,validacion_emocional,contencion_emocional,"Comprender la emoción y expresarle a la persona que fue reconocida genera contención."
+combination,,,,,,contencion_emocional,informacion_precisa,orientacion,"Luego de contener la emoción, aportar datos concretos permite indicar cómo avanzar."
+combination,,,,,,necesidades_detectadas,solucion_efectiva,respuesta_util,"Una solución se vuelve realmente útil cuando responde a la necesidad que fue identificada."
+combination,,,,,,cliente_comprendido,solucion_efectiva,cliente_satisfecho,"El cliente valora tanto sentirse comprendido como recibir una solución que resuelva su problema."
+combination,,,,,,cliente_enojado,escucha_activa,tension_reducida,"Dar espacio para explicar el problema y demostrar atención disminuye la tensión inicial."
+combination,,,,,,tension_reducida,solucion_efectiva,resolucion,"Cuando la tensión baja, una solución adecuada puede cerrar el problema de manera efectiva."
+combination,,,,,,conflicto_encauzado,solucion_efectiva,resolucion,"Un conflicto orientado al diálogo puede resolverse al aplicar una respuesta concreta."
+combination,,,,,,claridad,cliente_comprendido,confianza,"Comprender al cliente y explicar con claridad qué ocurrirá aumenta la confianza en la atención."
+combination,,,,,,respuesta_util,cliente_comprendido,cliente_satisfecho,"Una respuesta relevante, acompañada por comprensión, mejora la percepción final del servicio."
+combination,,,,,,pregunta_abierta,empatia,atencion_personalizada,"Las preguntas abiertas aportan contexto y la empatía permite adaptar la atención a la persona."
+combination,,,,,,necesidades_detectadas,empatia,atencion_personalizada,"Conocer la necesidad y considerar la perspectiva del cliente permite ajustar la respuesta."
+combination,,,,,,claridad,pregunta_abierta,acuerdo,"Aclarar la información y verificarla mediante preguntas facilita acordar los próximos pasos."
+combination,,,,,,confianza,acuerdo,relacion_fortalecida,"La confianza y los acuerdos cumplibles dan estabilidad al vínculo con el cliente."
+combination,,,,,,resolucion,confianza,experiencia_positiva,"Resolver el problema de una manera confiable transforma la interacción en una experiencia positiva."
+combination,,,,,,cliente_satisfecho,confianza,fidelizacion,"La satisfacción sostenida por confianza aumenta la predisposición a volver a elegir el servicio."
+combination,,,,,,experiencia_positiva,atencion_personalizada,fidelizacion,"Una buena experiencia que además se percibe personal fortalece la intención de mantener el vínculo."
+combination,,,,,,orientacion,solucion_efectiva,respuesta_util,"Una solución acompañada por instrucciones claras permite que el cliente pueda aplicarla."
+combination,,,,,,calma,escucha_activa,cliente_comprendido,"En un contexto más calmo, la escucha activa ayuda a que el cliente perciba una comprensión genuina."
+combination,,,,,,contencion_emocional,comunicacion_clara,confianza,"Contener primero y explicar después demuestra consideración y previsibilidad."
+combination,,,,,,acuerdo,solucion_efectiva,resolucion,"Una solución aceptada por ambas partes permite cerrar el caso con criterios compartidos."
+combination,,,,,,claridad,solucion_efectiva,respuesta_util,"Una solución clara es más fácil de comprender, ejecutar y valorar."
+combination,,,,,,fidelizacion,atencion_personalizada,relacion_fortalecida,"La continuidad del vínculo se fortalece cuando las futuras interacciones siguen siendo personalizadas."
+combination,,,,,,experiencia_positiva,claridad,prevencion_reclamos,"Una experiencia clara reduce confusiones y disminuye la probabilidad de reclamos posteriores."
+combination,,,,,,cliente_satisfecho,claridad,prevencion_reclamos,"Un cliente satisfecho que comprende lo resuelto tiene menos motivos para volver a reclamar por la misma situación."
+combination,,,,,,necesidades_detectadas,informacion_precisa,orientacion,"Al conocer la necesidad, es posible seleccionar la información concreta que guía al cliente."
+combination,,,,,,tension_reducida,validacion_emocional,calma,"La validación consolida la reducción de tensión y permite recuperar un estado de mayor calma."
+combination,,,,,,resolucion,cliente_comprendido,experiencia_positiva,"Resolver el problema sin descuidar la comprensión emocional mejora la experiencia completa."
